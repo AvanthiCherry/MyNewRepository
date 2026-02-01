@@ -1,0 +1,32 @@
+using System;
+
+namespace SampleApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Welcome to Sample .NET App!");
+
+            // Ask for user input
+            Console.Write("Enter your name: ");
+            string name = Console.ReadLine();
+
+            // Call a function
+            GreetUser(name);
+
+            // Simple loop
+            Console.WriteLine("\nCounting from 1 to 5:");
+            for (int i = 1; i <= 5; i++)
+            {
+                Console.WriteLine($"Number: {i}");
+            }
+        }
+
+        // Function to greet user
+        static void GreetUser(string userName)
+        {
+            Console.WriteLine($"Hello, {userName}! Nice to meet you.");
+        }
+    }
+}
